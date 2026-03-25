@@ -1,4 +1,14 @@
 # Mini-project-Group-4
+MEMBERS NAME
+- TAKU PRIESTLY
+-DJIME FOMETIO GLORIA FAITH
+-MAYENGO JESSICA
+-FOKOUO VALDES
+-PIEUMEU ANDY 
+- MOUNKAM KEVIN
+
+
+
 build a command line interface-based app that initializes a project, install dependencies, list installed packages, update dependencies, remove dependencies and display dependency tree.
 
 # Dependency Management System (DMS CLI)
@@ -66,4 +76,3 @@ node index.js  update             # Update all dependencies
 node index.js  audit              # Run security audit
 node index.js  tree               # Display dependency tree
 
-![alt text](image.png)
